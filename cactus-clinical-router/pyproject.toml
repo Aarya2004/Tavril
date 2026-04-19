@@ -1,0 +1,60 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cactus-clinical-router"
+version = "0.1.0"
+description = "Clinical-aware routing policy for Cactus SDK — healthcare LLM compliance + privacy"
+readme = "README.md"
+authors = [
+    {name = "Arav Kekane"},
+    {name = "Aarya Prakash"},
+]
+license = {text = "MIT"}
+requires-python = ">=3.10"
+keywords = [
+    "cactus",
+    "llm",
+    "healthcare",
+    "clinical",
+    "routing",
+    "privacy",
+    "hipaa",
+    "phi",
+    "on-device",
+    "gemma",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Healthcare Industry",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "pytest-cov>=4.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/medbuddy/cactus-clinical-router"
+Repository = "https://github.com/medbuddy/cactus-clinical-router"
+Issues = "https://github.com/medbuddy/cactus-clinical-router/issues"
+
+[tool.setuptools.packages.find]
+include = ["cactus_clinical_router*"]
+exclude = ["tests*", "examples*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+addopts = "-v --tb=short"

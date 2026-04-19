@@ -1,0 +1,57 @@
+{
+  "demoInteractions": [
+    {
+      "combo": ["warfarin", "aspirin", "fish oil"],
+      "severity": "MAJOR",
+      "headline": "Triple Bleed Risk",
+      "explanation": "Three different doctors, none of them know about the fish oil supplement. Each medication affects blood clotting through a different mechanism. Combined, they dramatically increase the risk of serious bleeding.",
+      "demoScript": "User mentions warfarin (cardiologist), aspirin (primary care), then casually mentions fish oil supplement. System catches the triple interaction.",
+      "impact": "Emotional climax of the demo - shows real-world gap in care coordination"
+    },
+    {
+      "combo": ["lisinopril", "ibuprofen"],
+      "severity": "MAJOR",
+      "headline": "Blood Pressure Med Negated + Kidney Risk",
+      "explanation": "NSAIDs like ibuprofen reduce the effectiveness of ACE inhibitors and increase kidney damage risk. Patients often take OTC ibuprofen without realizing the interaction.",
+      "demoScript": "User is on lisinopril, mentions they take Advil for back pain. System flags the interaction.",
+      "impact": "Shows OTC medications matter"
+    },
+    {
+      "combo": ["simvastatin", "grapefruit"],
+      "severity": "MAJOR",
+      "headline": "9x Statin Levels",
+      "explanation": "Grapefruit inhibits the enzyme that breaks down simvastatin, leading to dangerous accumulation and muscle damage risk.",
+      "demoScript": "User mentions they drink grapefruit juice every morning. System catches the food-drug interaction.",
+      "impact": "Shows food interactions are real and serious"
+    },
+    {
+      "combo": ["sertraline", "st. john's wort"],
+      "severity": "MAJOR",
+      "headline": "Serotonin Syndrome Risk",
+      "explanation": "Both increase serotonin. Combined, they can cause potentially life-threatening serotonin syndrome.",
+      "demoScript": "User is on sertraline for anxiety, mentions they started taking St. John's Wort for mood.",
+      "impact": "Shows supplement interactions matter"
+    },
+    {
+      "combo": ["metformin", "alcohol"],
+      "severity": "MODERATE",
+      "headline": "Lactic Acidosis Risk",
+      "explanation": "Both can cause lactic acid buildup. Combined with heavy drinking, risk increases significantly.",
+      "demoScript": "User on metformin mentions they had a few drinks last night.",
+      "impact": "Shows lifestyle factors matter"
+    },
+    {
+      "combo": ["warfarin", "leafy greens"],
+      "severity": "MODERATE",
+      "headline": "Inconsistent Anticoagulation",
+      "explanation": "Vitamin K in leafy greens counteracts warfarin. Sudden changes in vegetable intake can destabilize INR.",
+      "demoScript": "User on warfarin mentions they just started a new diet with lots of spinach.",
+      "impact": "Shows dietary changes matter"
+    }
+  ],
+  "pickForDemo": [
+    "warfarin + aspirin + fish oil",
+    "lisinopril + ibuprofen"
+  ],
+  "notes": "Pick 2-3 that flow naturally in conversation. The triple interaction (warfarin/aspirin/fish oil) should be the emotional climax."
+}

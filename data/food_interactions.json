@@ -1,0 +1,61 @@
+{
+  "interactions": [
+    {
+      "food": "grapefruit",
+      "drugs": ["simvastatin", "atorvastatin", "lovastatin", "amlodipine", "felodipine", "nifedipine"],
+      "severity": "MAJOR",
+      "description": "Grapefruit inhibits CYP3A4, dramatically increasing drug levels",
+      "recommendation": "Avoid grapefruit and grapefruit juice entirely"
+    },
+    {
+      "food": "leafy greens",
+      "drugs": ["warfarin"],
+      "severity": "MODERATE",
+      "description": "High vitamin K content counteracts anticoagulation",
+      "recommendation": "Keep vitamin K intake consistent day to day"
+    },
+    {
+      "food": "alcohol",
+      "drugs": ["metformin", "acetaminophen", "benzodiazepines", "opioids"],
+      "severity": "MAJOR",
+      "description": "Increases toxicity and side effects",
+      "recommendation": "Avoid or strictly limit alcohol consumption"
+    },
+    {
+      "food": "dairy",
+      "drugs": ["ciprofloxacin", "tetracycline", "doxycycline", "levothyroxine"],
+      "severity": "MODERATE",
+      "description": "Calcium reduces drug absorption",
+      "recommendation": "Take medication 2+ hours apart from dairy"
+    },
+    {
+      "food": "caffeine",
+      "drugs": ["ciprofloxacin", "theophylline", "clozapine"],
+      "severity": "MODERATE",
+      "description": "Drug reduces caffeine metabolism",
+      "recommendation": "Reduce caffeine intake while on medication"
+    },
+    {
+      "food": "tyramine foods",
+      "drugs": ["phenelzine", "tranylcypromine", "selegiline"],
+      "severity": "MAJOR",
+      "description": "Can cause dangerous blood pressure spikes with MAOIs",
+      "recommendation": "Strictly avoid aged cheese, cured meats, fermented foods"
+    },
+    {
+      "food": "potassium-rich foods",
+      "drugs": ["lisinopril", "losartan", "spironolactone"],
+      "severity": "MODERATE",
+      "description": "Risk of dangerous hyperkalemia",
+      "recommendation": "Moderate intake of bananas, oranges, potatoes"
+    },
+    {
+      "food": "fiber supplements",
+      "drugs": ["digoxin", "levothyroxine", "carbamazepine"],
+      "severity": "MINOR",
+      "description": "May reduce drug absorption",
+      "recommendation": "Take medication 2+ hours apart from fiber"
+    }
+  ],
+  "notes": "This is a curated list for demo purposes. Production would use a comprehensive database."
+}
