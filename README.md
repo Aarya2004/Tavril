@@ -70,6 +70,14 @@ npx expo start
 
 The Gemma 4 E2B model (~1 GB, INT4) is downloaded on first launch. Keep the phone plugged in for the initial fetch.
 
+If you want cloud fallback for out-of-database questions, create a local `.env` with:
+
+```bash
+EXPO_PUBLIC_GEMINI_API_KEY=your_key_here
+```
+
+No secrets are committed in this repository.
+
 ### Python backend
 
 ```bash
@@ -104,6 +112,25 @@ See `.env.example`.
 - Tested on iPhone 13 (4 GB RAM). Close other apps during demo.
 - INT4 quantization is mandatory at this memory budget.
 - Pre-download the model before any live demo.
+
+## Demo flow
+
+The strongest live demo path is the `Advocate` screen:
+
+1. Tap to speak.
+2. Say: `I take atorvastatin every night. I had grapefruit juice today. What happens if I also take acetaminophen for a headache?`
+3. Tap again to stop.
+
+Expected output:
+- on-device Gemma audio transcription
+- local PK computation
+- concentration curves with highlighted peak timing
+- PK ledger showing compute time, AUC0-12h, peak risk timing, and safe window
+- mitigation view comparing the requested path to the safer option
+
+Secondary prompt:
+
+- `I take sertraline 50 milligrams every morning. My doctor just prescribed tramadol for back pain.`
 
 ## License
 
